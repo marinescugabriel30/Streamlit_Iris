@@ -1,0 +1,16 @@
+
+Creează o aplicație web cu Streamlit care încarcă datasetul Iris(din scikit-learn), afișează statistici de bază, grafice simple și opțional antrenează un model de clasificare.
+
+Cerințe
+
+1) Încărcarea datelor Iris din `sklearn.datasets.load_iris()` și afișarea unui preview (primele 5 rânduri).
+
+2) Afișarea de statistici descriptive (media, minim, maxim) pentru o coloană numerică selectată dintr-un `selectbox`.
+
+3) Afișarea unui histogram pentru coloana numerică selectată.
+
+4) Afișarea unui scatter plot între două coloane numeric selectate (x și y).
+
+5) (Bonus) Antrenează rapid un model de clasificare (ex. `LogisticRegression`) cu un split train/test și afișează acuratețea.
+
+6) (Bonus) Adaugă un filtru text pe specie (setosa/versicolor/virginica) și afișează doar rândurile care corespund.
